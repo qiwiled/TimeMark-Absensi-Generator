@@ -1,0 +1,25 @@
+{
+"name": "Timemark Absensi Generator By Qiwiled",
+"short_name": "TimeMark Absensi",
+"description": "Generator stempel foto absensi TimeMark (Absen Masuk & Absen Pulang) dengan peta mini dan perhitungan durasi kerja otomatis.",
+"start_url": "./TimeMark%20Absensi%20Generator.html",
+"scope": "./",
+"display": "standalone",
+"background_color": "#0f172a",
+"theme_color": "#00a82d",
+"orientation": "portrait-primary",
+"icons": [
+{
+"src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%23009a29'/%3E%3Ctext x='96' y='118' font-size='76' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3ETM%3C/text%3E%3C/svg%3E",
+"sizes": "192x192",
+"type": "image/svg+xml",
+"purpose": "any"
+},
+{
+"src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23009a29'/%3E%3Ctext x='256' y='316' font-size='200' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3ETM%3C/text%3E%3C/svg%3E",
+"sizes": "512x512",
+"type": "image/svg+xml",
+"purpose": "any"
+}
+]
+}
